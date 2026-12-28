@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+<defs>
+  <marker id="ce" viewBox="0 0 10 8" refX="8.5" refY="4" markerWidth="7.5" markerHeight="6" orient="auto">
+    <path d="M0 0.9L9 4L0 7.1L1.9 4Z" fill="#302015"/>
+  </marker>
+  <marker id="cb" viewBox="0 0 10 8" refX="8.5" refY="4" markerWidth="7.5" markerHeight="6" orient="auto">
+    <path d="M0 0.9L9 4L0 7.1L1.9 4Z" fill="#986B3D"/>
+  </marker>
+</defs>
+<rect width="960" height="540" fill="#E2D6C1"/>
+<rect x="26" y="22" width="908" height="496" rx="4" fill="#F6F0E5" stroke="rgba(48,32,21,0.24)" stroke-width="1.3"/>
+<text x="64" y="64" fill="#986B3D" font-family="Georgia,Times New Roman,serif" font-size="13.5" font-weight="700" letter-spacing="2.2">CS:PASS  &#183;  PASSWORD VAULT ARCHITECTURE</text>
+<line x1="64" y1="80" x2="896" y2="80" stroke="rgba(48,32,21,0.16)" stroke-width="1.1"/>
+<rect x="64" y="156" width="176" height="86" rx="5" fill="#EDE3D2" stroke="#302015" stroke-width="1.6"/>
+<text x="152" y="191" text-anchor="middle" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="17" font-weight="700">Master Password</text>
+<text x="152" y="216" text-anchor="middle" fill="rgba(48,32,21,0.68)" font-family="Georgia,Times New Roman,serif" font-size="13.5">Account secret</text>
+<rect x="82" y="268" width="140" height="44" rx="4" fill="#F6F0E5" stroke="#986B3D" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="152" y="295" text-anchor="middle" fill="#7F572F" font-family="Georgia,Times New Roman,serif" font-size="14" font-weight="600">Unique User Salt</text>
+<path d="M240 182 L292 182 L292 138 L334 138" fill="none" stroke="rgba(48,32,21,0.58)" stroke-width="1.5" marker-end="url(#ce)"/>
+<rect x="342" y="106" width="214" height="64" rx="5" fill="#F6F0E5" stroke="rgba(48,32,21,0.45)" stroke-width="1.4"/>
+<text x="449" y="133" text-anchor="middle" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="15.5" font-weight="700">Password Hashing</text>
+<text x="449" y="154" text-anchor="middle" fill="rgba(48,32,21,0.68)" font-family="Georgia,Times New Roman,serif" font-size="13">One-way verification</text>
+<line x1="556" y1="138" x2="626" y2="138" stroke="rgba(48,32,21,0.58)" stroke-width="1.5" marker-end="url(#ce)"/>
+<rect x="634" y="106" width="262" height="64" rx="5" fill="#EDE3D2" stroke="rgba(48,32,21,0.34)" stroke-width="1.3"/>
+<text x="765" y="133" text-anchor="middle" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="15.5" font-weight="600">Account Sign-In</text>
+<text x="765" y="154" text-anchor="middle" fill="rgba(48,32,21,0.68)" font-family="Georgia,Times New Roman,serif" font-size="13">Stored hash check</text>
+<line x1="274" y1="194" x2="896" y2="194" stroke="rgba(48,32,21,0.14)" stroke-width="1.1" stroke-dasharray="5 5"/>
+<path d="M240 218 L292 218 L292 260 L334 260" fill="none" stroke="#986B3D" stroke-width="1.8" marker-end="url(#cb)"/>
+<path d="M222 290 L292 290 L292 260" fill="none" stroke="#986B3D" stroke-width="1.6"/>
+<rect x="342" y="218" width="214" height="84" rx="5" fill="rgba(152,107,61,0.09)" stroke="#986B3D" stroke-width="1.7"/>
+<text x="449" y="254" text-anchor="middle" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="16" font-weight="700">Key Derivation</text>
+<text x="449" y="278" text-anchor="middle" fill="#7F572F" font-family="Georgia,Times New Roman,serif" font-size="13.5" font-weight="600">Prepares encryption key</text>
+<line x1="556" y1="260" x2="626" y2="260" stroke="#986B3D" stroke-width="1.8" marker-end="url(#cb)"/>
+<rect x="634" y="218" width="262" height="84" rx="5" fill="#EDE3D2" stroke="#302015" stroke-width="1.7"/>
+<rect x="640" y="224" width="250" height="72" rx="3" fill="none" stroke="rgba(152,107,61,0.45)" stroke-width="1"/>
+<text x="765" y="254" text-anchor="middle" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="16" font-weight="700">Vault Encryption</text>
+<text x="765" y="278" text-anchor="middle" fill="#7F572F" font-family="Georgia,Times New Roman,serif" font-size="13.5" font-weight="600">Encrypt &amp; decrypt credentials</text>
+<line x1="765" y1="302" x2="765" y2="342" stroke="#986B3D" stroke-width="1.8" marker-end="url(#cb)"/>
+<rect x="64" y="352" width="832" height="134" rx="5" fill="#EDE3D2" stroke="rgba(48,32,21,0.28)" stroke-width="1.3"/>
+<rect x="64" y="352" width="832" height="34" rx="5" fill="rgba(48,32,21,0.06)"/>
+<line x1="64" y1="386" x2="896" y2="386" stroke="rgba(48,32,21,0.18)" stroke-width="1.1"/>
+<text x="86" y="374" fill="#7F572F" font-family="Georgia,Times New Roman,serif" font-size="13" font-weight="700" letter-spacing="1.4">ENCRYPTED VAULT STORAGE</text>
+<text x="348" y="374" fill="rgba(48,32,21,0.72)" font-family="Georgia,Times New Roman,serif" font-size="13" font-weight="600">WEBSITE</text>
+<text x="536" y="374" fill="rgba(48,32,21,0.72)" font-family="Georgia,Times New Roman,serif" font-size="13" font-weight="600">PROTECTED PASSWORD DATA</text>
+<circle cx="94" cy="409" r="3.5" fill="#986B3D"/>
+<text x="112" y="414" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="14" font-weight="600">Entry 01</text>
+<text x="348" y="414" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="14">google.com</text>
+<text x="536" y="414" fill="rgba(48,32,21,0.70)" font-family="Consolas,Courier New,monospace" font-size="13.5">gAAAAABm9x4K7p...f82Q==</text>
+<line x1="86" y1="427" x2="874" y2="427" stroke="rgba(48,32,21,0.10)" stroke-width="1"/>
+<circle cx="94" cy="444" r="3.5" fill="#986B3D"/>
+<text x="112" y="449" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="14" font-weight="600">Entry 02</text>
+<text x="348" y="449" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="14">edx.org</text>
+<text x="536" y="449" fill="rgba(48,32,21,0.70)" font-family="Consolas,Courier New,monospace" font-size="13.5">gAAAAABm9x5L2w...a19R==</text>
+<line x1="86" y1="462" x2="874" y2="462" stroke="rgba(48,32,21,0.10)" stroke-width="1"/>
+<circle cx="94" cy="476" r="3.5" fill="#986B3D"/>
+<text x="112" y="480" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="14" font-weight="600">Entry 03</text>
+<text x="348" y="480" fill="#302015" font-family="Georgia,Times New Roman,serif" font-size="14">github.com</text>
+<text x="536" y="480" fill="rgba(48,32,21,0.70)" font-family="Consolas,Courier New,monospace" font-size="13.5">gAAAAABm9x8N0q...c47T==</text>
+</svg>

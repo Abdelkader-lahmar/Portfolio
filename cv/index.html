@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CV – Abdelkader Lahmar</title>
+<meta name="description" content="Curriculum Vitae of Abdelkader Lahmar — Energy Systems Engineering Student at École Nationale Polytechnique d'Oran (ENPO-MA).">
+<meta name="theme-color" content="#EDE3D2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23302015'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='%23EDE3D2' font-family='Georgia,serif' font-weight='700' letter-spacing='1'%3EAL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500;1,8..60,600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  .cv-wrap {
+    max-width: 900px;
+    margin-inline: auto;
+  }
+  .cv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 20px;
+    margin-bottom: 26px;
+  }
+  .cv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .cv-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    font-size: 14.5px;
+    line-height: 1.2;
+  }
+  .cv-btn svg {
+    width: 15px;
+    height: 15px;
+    flex: none;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* Archival A4-inspired CV sheet */
+  .cv-sheet {
+    background: var(--sf);
+    border: 1px solid var(--bd2);
+    border-radius: var(--r);
+    box-shadow: 0 8px 28px rgba(48, 32, 21, 0.08);
+    padding: clamp(28px, 5vw, 56px) clamp(22px, 5.5vw, 60px);
+    color: var(--tx);
+    line-height: 1.56;
+  }
+
+  /* Header */
+  .cv-header {
+    display: grid;
+    grid-template-columns: 128px minmax(0, 1fr);
+    gap: 20px 26px;
+    align-items: start;
+    margin-bottom: 22px;
+  }
+  .cv-photo {
+    width: 128px;
+    aspect-ratio: 4 / 5;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--bd2);
+    background: var(--band);
+  }
+  .cv-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 25%;
+  }
+  .cv-identity {
+    min-width: 0;
+  }
+  .cv-name {
+    font-size: clamp(26px, 3.6vw, 34px);
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    color: var(--tx);
+    margin: 0 0 6px;
+    text-transform: uppercase;
+  }
+  .cv-tagline {
+    font-size: clamp(16px, 1.8vw, 18.5px);
+    font-style: italic;
+    font-weight: 500;
+    color: #5C4A3A;
+    margin: 0 0 12px;
+    line-height: 1.35;
+  }
+  .cv-hrule {
+    height: 1.5px;
+    background: var(--ac);
+    border: 0;
+    margin: 0 0 10px;
+  }
+  .cv-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 14.5px;
+    color: #5C4A3A;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .cv-contact a {
+    color: var(--tx);
+    text-decoration-color: rgba(152, 107, 61, 0.45);
+    text-underline-offset: 3px;
+  }
+  .cv-contact a:hover {
+    color: var(--ac-t);
+    text-decoration-color: var(--ac);
+  }
+  .cv-dot {
+    color: var(--ac);
+    margin-inline: 6px;
+  }
+
+  /* Sections */
+  .cv-section {
+    margin-top: 24px;
+  }
+  .cv-section-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 16.5px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ac-t);
+    border-bottom: 1.5px solid var(--ac);
+    padding-bottom: 4px;
+    margin: 0 0 12px;
+  }
+  .cv-section-title a {
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--s2);
+    text-decoration-color: rgba(152, 107, 61, 0.45);
+    white-space: nowrap;
+  }
+  .cv-section-title a:hover {
+    color: var(--ac-t);
+  }
+  .cv-summary {
+    margin: 0;
+    font-size: 15.5px;
+    color: #5C4A3A;
+    line-height: 1.62;
+  }
+
+  /* Entries */
+  .cv-entry {
+    margin-bottom: 14px;
+  }
+  .cv-entry:last-child {
+    margin-bottom: 0;
+  }
+  .cv-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2px 16px;
+  }
+  .cv-entry-head {
+    font-size: 16px;
+    color: var(--tx);
+    line-height: 1.35;
+  }
+  .cv-entry-head strong {
+    font-weight: 700;
+    color: var(--tx);
+  }
+  .cv-entry-meta {
+    font-size: 14.5px;
+    color: #5C4A3A;
+    font-weight: 400;
+  }
+  .cv-date {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #5C4A3A;
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }
+  .cv-inst {
+    font-style: italic;
+    font-size: 15px;
+    color: #5C4A3A;
+    margin: 1px 0 4px;
+  }
+  .cv-role {
+    margin-top: 8px;
+  }
+  .cv-role:first-of-type {
+    margin-top: 5px;
+  }
+  .cv-role-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2px 16px;
+    padding-left: 10px;
+  }
+  .cv-role-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--tx);
+  }
+  .cv-bullets {
+    margin: 3px 0 0;
+    padding-left: 26px;
+    color: #5C4A3A;
+    font-size: 15px;
+    line-height: 1.54;
+  }
+  .cv-bullets li {
+    padding-left: 2px;
+  }
+  .cv-bullets li::marker {
+    color: #5C4A3A;
+  }
+
+  /* Certifications */
+  .cv-cert-group {
+    margin-bottom: 9px;
+    font-size: 15px;
+    line-height: 1.56;
+    color: #5C4A3A;
+  }
+  .cv-cert-group:last-child {
+    margin-bottom: 0;
+  }
+  .cv-cert-group strong {
+    color: var(--tx);
+    font-weight: 700;
+    font-size: 15.5px;
+    margin-right: 8px;
+  }
+  .cv-cert-block strong {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 2px;
+  }
+
+  /* Skills & Languages */
+  .cv-kv-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0;
+  }
+  .cv-kv {
+    font-size: 15px;
+    line-height: 1.56;
+    color: #5C4A3A;
+    margin: 0;
+  }
+  .cv-kv strong {
+    color: var(--tx);
+    font-weight: 700;
+    margin-right: 8px;
+  }
+
+  .cv-bottom-note {
+    display: flex;
+    justify-content: center;
+    margin-top: 26px;
+  }
+
+  @media (max-width: 600px) {
+    .cv-header {
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 14px 18px;
+    }
+    .cv-photo {
+      width: 96px;
+    }
+    .cv-toolbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .cv-actions {
+      width: 100%;
+    }
+    .cv-btn {
+      flex: 1 1 auto;
+      justify-content: center;
+    }
+    .cv-role-head {
+      padding-left: 0;
+    }
+    .cv-bullets {
+      padding-left: 18px;
+    }
+    .cv-date {
+      white-space: normal;
+    }
+  }
+
+  @media (max-width: 440px) {
+    .cv-header {
+      grid-template-columns: 1fr;
+    }
+    .cv-photo {
+      width: 112px;
+    }
+  }
+
+  @media print {
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+    body {
+      background: #fff !important;
+      color: #302015 !important;
+      font-size: 10.5pt;
+    }
+    #bar,
+    nav,
+    .cv-toolbar,
+    .cv-bottom-note,
+    .foot,
+    .cv-section-title a {
+      display: none !important;
+    }
+    #view {
+      padding: 0 !important;
+    }
+    .wrap,
+    .cv-wrap {
+      width: 100% !important;
+      max-width: none !important;
+      margin: 0 !important;
+    }
+    .cv-sheet {
+      border: 0 !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      background: #fff !important;
+      padding: 0 !important;
+    }
+    .cv-contact a {
+      text-decoration: none;
+    }
+    .cv-entry {
+      break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body data-page="cv" data-root="../">
+<i id="bar"></i>
+<nav aria-label="Primary">
+<a class="logo" href="../index.html#top" aria-label="Home">AL.</a>
+<button class="mbtn" id="mb" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span><span class="mbtn-ic" aria-hidden="true"><span></span><span></span></span></button>
+<ul id="menu"><li><a href="../index.html#work">Projects</a></li><li><a href="../index.html#journey">Journey</a></li><li><a href="../index.html#certifications">Certifications</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+</nav>
+
+<main id="view">
+<div class="wrap cv-wrap">
+  <div class="cv-toolbar">
+    <a class="back" href="../index.html#top">← Home</a>
+    <div class="cv-actions">
+      <a class="btn pri cv-btn" href="../CV_Abdelkader_Lahmar.pdf" download="CV_Abdelkader_Lahmar.pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span>Download PDF</span>
+      </a>
+      <a class="btn cv-btn" href="../CV_Abdelkader_Lahmar.pdf" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+        <span>Open PDF</span>
+      </a>
+    </div>
+  </div>
+
+  <article class="cv-sheet" aria-label="Curriculum Vitae of Abdelkader Lahmar">
+    <header class="cv-header">
+      <div class="cv-photo">
+        <img src="../assets/images/media-001.webp" alt="Portrait of Abdelkader Lahmar" decoding="async">
+      </div>
+      <div class="cv-identity">
+        <h1 class="cv-name">Abdelkader Lahmar</h1>
+        <p class="cv-tagline">Energy Systems Engineering Student<span class="cv-dot">·</span>Future Researcher</p>
+        <hr class="cv-hrule">
+        <div class="cv-contact">
+          <div><a href="tel:+213777689653">+213 777 689 653</a><span class="cv-dot">·</span><a href="mailto:lahmarabdelkader2006@gmail.com">lahmarabdelkader2006@gmail.com</a></div>
+          <div>Es-Senia, Oran, Algeria</div>
+          <div><a href="https://linkedin.com/in/abdelkader-lahmar" target="_blank" rel="noopener noreferrer">linkedin.com/in/abdelkader-lahmar</a><span class="cv-dot">·</span><a href="https://github.com/Abdelkader-lahmar" target="_blank" rel="noopener noreferrer">github.com/Abdelkader-lahmar</a></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title">Professional Summary</h2>
+      <p class="cv-summary">Energy Systems Engineering student at École Nationale Polytechnique d’Oran (ENPO-MA) with a strong interest in mechanical design, engineering simulation, computational fluid dynamics, and numerical methods. Holder of multiple SOLIDWORKS Professional certifications and MathWorks (MATLAB/Simulink) training, with hands-on experience in structural analysis, CFD, and model-based simulation. Active in leadership roles across engineering teams and student organizations, progressing from technical contributor to department and team leadership.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title">Education</h2>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>Engineer’s Degree — Energy Systems Engineering</strong></div>
+          <span class="cv-date">2025 – 2028</span>
+        </div>
+        <div class="cv-inst">École Nationale Polytechnique d’Oran (ENPO-MA)</div>
+        <ul class="cv-bullets">
+          <li>Thermodynamics, Mechanics, Material Resistance, Fluid Mechanics, Heat Transfer, Mechanical Design, Industrial Systems</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>Pre-Engineering Studies</strong></div>
+          <span class="cv-date">2023 – 2025</span>
+        </div>
+        <div class="cv-inst">École Nationale Polytechnique d’Oran (ENPO-MA)</div>
+        <ul class="cv-bullets">
+          <li>Fluid Mechanics, Physics, Mathematics, Electricity and Electronics, Rational Mechanics, Chemistry</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title">Experience</h2>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>Fiat (Stellantis El Djazair)</strong><span class="cv-entry-meta"><span class="cv-dot">·</span>Internship<span class="cv-dot">·</span>Tafraoui, Oran</span></div>
+          <span class="cv-date">Mar 2026 – Apr 2026</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Observed automotive manufacturing workflows and assisted engineering staff in technical operations</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>Sonatrach</strong><span class="cv-entry-meta"><span class="cv-dot">·</span>Internship<span class="cv-dot">·</span>Arzew, Oran</span></div>
+          <span class="cv-date">Jan 2026</span>
+        </div>
+        <ul class="cv-bullets">
+          <li>Observed large-scale industrial energy operations, process engineering, and safety procedures</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>KAWN Team</strong><span class="cv-entry-meta"><span class="cv-dot">·</span>Es-Senia, Oran</span></div>
+          <span class="cv-date">Sep 2026 – Present</span>
+        </div>
+
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Team Manager</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Coordinate engineering work and documentation on SIRAJ-01, a two-stage sounding rocket for CIAAR 2026; personal focus on structural and CFD analysis</li>
+          </ul>
+        </div>
+
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Structural Integrity Lead</span>
+            <span class="cv-date">Feb 2026 – Sep 2026</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Led structural analysis and composite design for a single-stage rocket at TEKNOFEST 2026; verified safety via SOLIDWORKS Simulation and ANSYS</li>
+          </ul>
+        </div>
+
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Member — Material Strength Team</span>
+            <span class="cv-date">Nov 2025 – Feb 2026</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Performed material resistance studies and structural calculations on team components</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>ASEEL Racing Team</strong><span class="cv-entry-meta"><span class="cv-dot">·</span>Es-Senia, Oran</span></div>
+          <span class="cv-date">Apr 2026 – Present</span>
+        </div>
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Member — Vehicle Structure</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Contribute to chassis design and structural analysis for a Formula Student vehicle</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-row">
+          <div class="cv-entry-head"><strong>Engineering Pioneers Club</strong><span class="cv-entry-meta"><span class="cv-dot">·</span>Es-Senia, Oran</span></div>
+          <span class="cv-date">Oct 2025 – Present</span>
+        </div>
+
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Head of Science Department</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Lead technical activities, workshops, and presentations for the student engineering club</li>
+          </ul>
+        </div>
+
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Head of Charity Department</span>
+            <span class="cv-date">Aug 2024 – Oct 2025</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Organized charity campaigns and coordinated volunteers</li>
+          </ul>
+        </div>
+
+        <div class="cv-role">
+          <div class="cv-role-head">
+            <span class="cv-role-title">– Founding Member</span>
+            <span class="cv-date">Sep 2023 – Aug 2024</span>
+          </div>
+          <ul class="cv-bullets">
+            <li>Participated in club activities and projects from the founding period</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title">
+        <span>Certifications</span>
+        <a href="../certifications/index.html">Verify all 15 →</a>
+      </h2>
+      <div class="cv-cert-group cv-cert-block">
+        <strong>SOLIDWORKS (Dassault Systèmes)</strong>
+        Design Associate (CSWA)<span class="cv-dot">·</span>Design Professional (CSWP)<span class="cv-dot">·</span>Drawing Tools, Weldments, Sheet Metal &amp; Surfacing Professional (CSWPA)<span class="cv-dot">·</span>Additive Manufacturing Associate<span class="cv-dot">·</span>Simulation Associate &amp; Professional (CSWP-S)<span class="cv-dot">·</span>Flow Simulation Professional
+      </div>
+      <div class="cv-cert-group">
+        <strong>MathWorks</strong>
+        MATLAB Onramp<span class="cv-dot">·</span>Simulink Onramp
+      </div>
+      <div class="cv-cert-group">
+        <strong>Harvard University (CS50)</strong>
+        CS50x — Introduction to Computer Science<span class="cv-dot">·</span>CS50P — Introduction to Programming with Python
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title">Technical Skills</h2>
+      <div class="cv-kv-list">
+        <p class="cv-kv"><strong>Simulation &amp; Analysis</strong>SOLIDWORKS Simulation (Static, Flow/CFD)<span class="cv-dot">·</span>FEA/FEM<span class="cv-dot">·</span>Linear &amp; Nonlinear Analysis<span class="cv-dot">·</span>Dynamic System Simulation<span class="cv-dot">·</span>CFD</p>
+        <p class="cv-kv"><strong>Modeling &amp; Programming</strong>MATLAB<span class="cv-dot">·</span>Simulink<span class="cv-dot">·</span>Model-Based Design<span class="cv-dot">·</span>Numerical Methods<span class="cv-dot">·</span>Python<span class="cv-dot">·</span>Algorithmic Thinking<span class="cv-dot">·</span>C (basics)<span class="cv-dot">·</span>VBA/Excel</p>
+        <p class="cv-kv"><strong>CAD &amp; Design</strong>SOLIDWORKS<span class="cv-dot">·</span>Technical Drawing<span class="cv-dot">·</span>Sheet Metal<span class="cv-dot">·</span>Weldments<span class="cv-dot">·</span>Surfacing<span class="cv-dot">·</span>Mechanical Design<span class="cv-dot">·</span>Assembly Modeling</p>
+        <p class="cv-kv"><strong>Engineering</strong>Material Resistance<span class="cv-dot">·</span>Vehicle Structures<span class="cv-dot">·</span>Energy Systems<span class="cv-dot">·</span>Mathematical Modeling<span class="cv-dot">·</span>Manufacturing Basics</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title">Languages &amp; Soft Skills</h2>
+      <div class="cv-kv-list">
+        <p class="cv-kv"><strong>Languages</strong>Arabic — Native<span class="cv-dot">·</span>English — Professional<span class="cv-dot">·</span>French — Intermediate</p>
+        <p class="cv-kv"><strong>Soft Skills</strong>Leadership<span class="cv-dot">·</span>Teamwork<span class="cv-dot">·</span>Analytical Thinking<span class="cv-dot">·</span>Scientific Curiosity<span class="cv-dot">·</span>Problem Solving<span class="cv-dot">·</span>Communication<span class="cv-dot">·</span>Self-Learning<span class="cv-dot">·</span>Research Mindset<span class="cv-dot">·</span>Adaptability</p>
+      </div>
+    </section>
+  </article>
+
+  <div class="cv-bottom-note">
+    <a class="btn cv-btn" href="../CV_Abdelkader_Lahmar.pdf" download="CV_Abdelkader_Lahmar.pdf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      <span>Download CV as PDF</span>
+    </a>
+  </div>
+</div>
+<div class="wrap"><footer class="foot"><span>© 2026 · Abdelkader Lahmar · All rights reserved</span></footer></div>
+</main>
+<dialog class="cm" id="cm" aria-labelledby="cmt"><button class="cmx" id="cmx" type="button" aria-label="Close details">&times;</button><div class="cmi" id="cmi"></div></dialog>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
